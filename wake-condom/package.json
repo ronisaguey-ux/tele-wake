@@ -1,0 +1,9 @@
+{
+  "name": "wake-condom",
+  "version": "1.0.0",
+  "description": "Token-budgeted, session-scoped wakes for OpenCode agents (MCP + scheduler).",
+  "type": "module",
+  "bin": { "wake-condom": "bin/wake-condom.js" },
+  "scripts": { "test": "bash test/run.sh" },
+  "license": "MIT"
+}
